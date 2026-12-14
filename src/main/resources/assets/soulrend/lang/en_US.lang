@@ -1,0 +1,22 @@
+itemGroup.soulrend=SoulRend
+item.soulrend.soul_shard.name=Soul Shard
+item.soulrend.soul_blade.name=Soul Rend Blade
+item.soulrend.soulfire_charge.name=Soulfire Charge
+tile.soulrend.soul_crystal_block.name=Soul Crystal Block
+tile.soulrend.soul_lamp.name=Soul Lamp
+
+tooltip.soulrend.soul_shard=A cold crystal left behind by fallen monsters.
+tooltip.soulrend.soul_blade.souls=Souls: %d / %d
+tooltip.soulrend.soul_blade.bonus=Soul damage bonus: +%.1f
+tooltip.soulrend.soul_blade.lifesteal=Vein of Souls: attacks restore health
+tooltip.soulrend.soul_blade.lifesteal_locked=Vein of Souls: unlocked at %d souls
+tooltip.soulrend.soul_blade.ignite=Soul Burn: attacks set targets ablaze
+tooltip.soulrend.soul_blade.ignite_locked=Soul Burn: unlocked at %d souls
+tooltip.soulrend.soul_blade.nova=Sneak + Right-click: Soul Nova (-%d souls)
+tooltip.soulrend.soul_blade.nova_locked=Soul Nova needs %d souls
+
+chat.soulrend.nova_not_enough=Not enough souls (%d required).
+chat.soulrend.nova_cooldown=Soul Nova is recharging (%.1f s).
+chat.soulrend.nova_cast=Soul Nova released! %d souls consumed, %d / %d remain.
+
+death.attack.soulrend.nova=%1$s was torn apart by %2$s's Soul Nova

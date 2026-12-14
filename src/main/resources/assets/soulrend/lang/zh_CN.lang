@@ -1,0 +1,22 @@
+itemGroup.soulrend=噬魂
+item.soulrend.soul_shard.name=灵魂碎片
+item.soulrend.soul_blade.name=噬魂之刃
+item.soulrend.soulfire_charge.name=魂火弹
+tile.soulrend.soul_crystal_block.name=灵魂水晶块
+tile.soulrend.soul_lamp.name=魂灯
+
+tooltip.soulrend.soul_shard=倒下的怪物留下的冰冷结晶。
+tooltip.soulrend.soul_blade.souls=灵魂：%d / %d
+tooltip.soulrend.soul_blade.bonus=灵魂伤害加成：+%.1f
+tooltip.soulrend.soul_blade.lifesteal=噬魂：攻击时恢复生命
+tooltip.soulrend.soul_blade.lifesteal_locked=噬魂：%d 灵魂时解锁
+tooltip.soulrend.soul_blade.ignite=焚魂：攻击点燃目标
+tooltip.soulrend.soul_blade.ignite_locked=焚魂：%d 灵魂时解锁
+tooltip.soulrend.soul_blade.nova=潜行 + 右键：灵魂新星（-%d 灵魂）
+tooltip.soulrend.soul_blade.nova_locked=需要 %d 灵魂才能释放灵魂新星
+
+chat.soulrend.nova_not_enough=灵魂不足（需要 %d）。
+chat.soulrend.nova_cooldown=灵魂新星冷却中（%.1f 秒）。
+chat.soulrend.nova_cast=灵魂新星爆发！消耗 %d 灵魂，剩余 %d / %d。
+
+death.attack.soulrend.nova=%1$s 被 %2$s 的灵魂新星撕裂了

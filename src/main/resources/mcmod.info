@@ -1,0 +1,17 @@
+[
+  {
+    "modid": "soulrend",
+    "name": "SoulRend 噬魂",
+    "description": "一个紧凑的 1.8.9 战斗成长模组：收集灵魂碎片，锻造噬魂之刃，以击杀积蓄灵魂并释放灵魂新星。",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/SanWeiZb/SoulRend",
+    "updateUrl": "",
+    "authorList": ["SanWeiZb"],
+    "credits": "Built for Minecraft Forge 1.8.9.",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "dependencies": []
+  }
+]
