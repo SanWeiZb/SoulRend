@@ -1,21 +1,25 @@
-MIT License
+# 版权声明 / Copyright Notice
 
-Copyright (c) 2026 SanWeiZb
+Copyright © 2026 SanWeiZb. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## 中文
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+本项目（包括源代码、贴图、文档与已发布成品，以下统称“本项目”）的著作权归 SanWeiZb 所有，保留所有权利。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+未经著作权人事先书面许可，任何人不得：
+
+- 复制、转载、镜像或再分发本项目的全部或任何部分
+- 修改本项目并发布修改后的版本
+- 将本项目用于商业用途
+- 以本项目为基础制作衍生作品并发布
+
+**允许**：下载并使用已发布的成品 jar，在你自己的游戏里游玩。
+
+## English
+
+This project (source code, textures, documentation and released builds) is the
+property of SanWeiZb. All rights reserved.
+
+No part of this project may be copied, modified, redistributed, mirrored, or
+used commercially without prior written permission from the copyright holder.
+You may download and use the released jar to play with it for personal use.
